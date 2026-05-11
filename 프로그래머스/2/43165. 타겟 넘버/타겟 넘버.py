@@ -14,8 +14,6 @@ def solution(numbers, target):
         bfs = temp
     
     # 계산한 값들을 bfs에 넣고, target과 같은 값이 있다면 count
-    for k in bfs:
-        if k == target:
-            answer += 1
+    answer = bfs.count(target)
             
     return answer
